@@ -33,7 +33,7 @@ PADRAO = dict(
 )
 
 ESTILOS = {
-    'Normal': dict(recuo=1.25, depois=6),
+    'Normal': dict(recuo=1.5, depois=6),
     # 1 TÍTULO DE SEÇÃO PRIMÁRIA: maiúsculas, negrito, nova página
     'Heading 1': dict(negrito=True, maiusculas=True, alinhamento=ESQUERDA, depois=18, nova_pagina=True),
     # 1.1 Título de seção secundária: negrito
