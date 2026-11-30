@@ -5,13 +5,11 @@ autor: Maria Eduarda Ferreira Oliveira Duque
 titulo: DOCUMENTAÇÃO COMO CÓDIGO
 subtitulo: uma abordagem para a gestão do conhecimento no setor público
 natureza: Projeto de Monografia apresentado ao Curso de Pós-graduação em Inovação, Estratégia e Gestão Pública Avançada da Escola de Governo Professor Paulo Neves de Carvalho da Fundação João Pinheiro.
-orientadora: Renata de Souza França.
+orientadora: Dra. Renata de Souza França.
 cidade: Belo Horizonte
 ano: 2026
 
 estilos:
-  Normal:
-    recuo: 2.25
   Heading 1:
     nova_pagina: false
 ---
@@ -21,15 +19,17 @@ estilos:
 
 # 1 CONTEXTUALIZAÇÃO
 
-A gestão do conhecimento, que inclui captar, difundir e compartilhar informações, é essencial para que uma organização, seja ela privada ou pública, ganhe eficiência, promova inovação, aprimore a tomada de decisão e alcance seus objetivos, de forma dinâmica e em adaptação constante. Para isso, torna-se necessário desenvolver uma cultura de comunicação aberta e fluida, bem como incentivar a interação entre colaboradores, sistemas e recursos organizacionais, com confiança, empatia e alinhamento de objetivos, de modo a criar ambientes que favoreçam a experimentação e o diálogo (SILVA; SOUZA, 2025, p. 64-68).
+A gestão do conhecimento, que inclui captar, difundir e compartilhar informações (Camargo; Pereira, 2017, p. 179 apud Silva; Souza, 2025, p. 64), é essencial para que uma organização, seja privada ou pública, ganhe eficiência, promova inovação, aprimore a tomada de decisão e alcance seus objetivos, de forma dinâmica e em adaptação constante. Para isso, torna-se necessário desenvolver uma cultura de comunicação aberta e fluida, bem como incentivar a interação entre colaboradores, sistemas e recursos organizacionais, com confiança, empatia e alinhamento de objetivos, de modo a criar ambientes que favoreçam a experimentação e o diálogo (Silva; Souza, 2025, p. 64-68).
 
-Entretanto, no caso do setor público, entre os principais desafios está a perda de conhecimento tácito, agravada pela alta rotatividade de servidores, pelas aposentadorias, pelas mudanças de gestão e pelas barreiras burocráticas, bem como pela ausência de uma cultura voltada à aprendizagem organizacional continuada e à inovação (SILVA; SOUZA, 2025, p. 70). A limitação de conhecimento sobre processos de gestão da informação, a falta de recursos humanos e orçamentários e o uso de linguagem própria e técnica de cada setor também podem ser elencados como desafios para a implementação de sistemas de gerenciamento do conhecimento (SCLESINGER *et al.*, 2008 apud RIPOLI; MARTELLO; BUSSADORI, 2022, p. 2).
+No caso do setor público, entre os principais desafios está a perda de conhecimento tácito, agravada pela alta rotatividade de servidores, pelas aposentadorias, pelas mudanças de gestão e pelas barreiras burocráticas, bem como pela ausência de uma cultura voltada à aprendizagem organizacional continuada e à inovação (Silva; Souza, 2025, p. 70). A limitação de conhecimento sobre processos de gestão da informação, a falta de recursos humanos e orçamentários e o uso de linguagem própria e técnica de cada setor também podem ser elencados como desafios para a implementação de sistemas de gerenciamento do conhecimento (Sclesinger *et al.*, 2008 apud Ripoli; Martello; Bussadori, 2022, p. 2).
 
-Esse cenário impacta negativamente a prestação dos serviços públicos e o atendimento das demandas da população por qualidade, diversidade, continuidade, transparência e inovação (SILVA; SOUZA, 2025, p. 71). Pode-se ainda dizer que a ausência de gestão do conhecimento gera ineficiência nos gastos públicos e na administração, além de contribuir para o fracasso na implantação de programas (RIPOLI; MARTELLO; BUSSADORI, 2022, p. 13).
+A perda de conhecimento no setor público impacta negativamente a prestação dos serviços públicos e o atendimento das demandas da população por qualidade, diversidade, continuidade, transparência e inovação (Silva; Souza, 2025, p. 71). Pode-se ainda dizer que a ausência de gestão do conhecimento gera ineficiência nos gastos públicos e na administração, além de contribuir para o fracasso na implantação de programas (Ripoli; Martello; Bussadori, 2022, p. 13).
 
-Portanto, para enfrentar esse cenário, torna-se essencial a utilização de ferramentas, sistemas e métodos de gestão do conhecimento, como os sistemas de gestão de conteúdo (*Content Management System* – CMS), as plataformas colaborativas (redes corporativas e *wikis*), as bases de dados e repositórios de conhecimento e as ferramentas de aprendizado *online* (SILVA; SOUZA, 2025, p. 67-69). Segundo FIA (2009 apud RIBEIRO; IZQUIERDO, 2017, p. 67-73), pode-se elencar ainda técnicas como: redes de pessoas, páginas amarelas, comunidades de práticas, divulgação de práticas relevantes, registro de lições aprendidas, *brainstorming*, *storytelling*, entrevistas de saída, mapas de conhecimento, *coaching* e repositórios de conhecimento.
+Portanto, torna-se essencial a utilização de ferramentas, sistemas e métodos de gestão do conhecimento, como os sistemas de gestão de conteúdo (*Content Management System* – CMS), as plataformas colaborativas (redes corporativas e *wikis*), as bases de dados e repositórios de conhecimento e as ferramentas de aprendizado *online* (Silva; Souza, 2025, p. 67-69). Segundo FIA (2009 apud Ribeiro; Izquierdo, 2017, p. 67-73), pode-se elencar ainda técnicas como: redes de pessoas, páginas amarelas, comunidades de práticas, divulgação de práticas relevantes, registro de lições aprendidas, *brainstorming*, *storytelling*, entrevistas de saída, mapas de conhecimento, *coaching* e repositórios de conhecimento.
 
-Nesse contexto, destaca-se a abordagem *Docs as Code*, que se apresenta como uma alternativa para a gestão da documentação institucional. Segundo Gentle (2023), tratar a documentação como código significa armazenar os arquivos em um sistema de controle de versões, gerar documentos automaticamente, submetê-los à revisão de pessoas de confiança e publicá-los com pouca intervenção manual. Além disso, a abordagem favorece o trabalho remoto e a comunicação assíncrona, uma vez que as notificações e as ferramentas das plataformas de versionamento facilitam a distribuição do trabalho de forma colaborativa (GENTLE, 2023). Como cada tarefa distribuída fica registrada na plataforma, com seu responsável, sua discussão e as alterações realizadas, esse histórico permanece disponível mesmo após a saída do autor, o que pode contribuir para reduzir a perda de memória institucional.
+Nesse contexto, destaca-se a abordagem *Docs as Code*, que se apresenta como uma alternativa para a gestão da documentação institucional. Segundo Gentle (2023) tratar a documentação como código significa armazenar os arquivos em um sistema de controle de versões, gerar documentos automaticamente, submetê-los à revisão de pessoas de confiança e publicá-los com pouca intervenção manual. Além disso, a abordagem favorece o trabalho remoto e a comunicação assíncrona, uma vez que as notificações e as ferramentas das plataformas de versionamento facilitam a distribuição do trabalho de forma colaborativa (Gentle, 2023). Como cada tarefa distribuída fica registrada na plataforma, com seu responsável, sua discussão e as alterações realizadas, esse histórico permanece disponível mesmo após a saída do autor, o que pode contribuir para reduzir a perda de memória institucional.
+
+Este projeto está dividido em sete seções. A primeira apresentou esta breve contextualização. A seção 2 apresenta o tema e os objetivos do estudo, e a seção 3, a justificativa da pesquisa. Em seguida, a seção 4 delimita o objeto, com o problema e as hipóteses, e a seção 5 descreve a metodologia. A seção 6 apresenta o embasamento teórico e, por fim, a seção 7 traz o cronograma de execução da pesquisa.
 
 &nbsp;
 
@@ -41,7 +41,7 @@ O tema desta pesquisa é a gestão do conhecimento e a preservação da memória
 
 ## 2.2 Objetivo Geral
 
-A partir do contexto e da delimitação do tema apresentados, o objetivo geral da pesquisa será: investigar a aplicabilidade dos princípios do *Docs as Code* como estratégia de mitigação da perda de memória institucional e aprimoramento do ciclo de vida do conhecimento explícito na Administração Pública.
+A partir do contexto e da delimitação do tema apresentados, o objetivo geral da pesquisa será: investigar, sob a luz da teoria, a aplicabilidade dos princípios do *Docs as Code* como estratégia de mitigação da perda de memória institucional e aprimoramento do ciclo de vida do conhecimento explícito na Administração Pública.
 
 ## 2.3 Objetivos Específicos
 
@@ -49,9 +49,9 @@ Para alcançar o objetivo geral, a pesquisa terá como objetivos específicos:
 
 1) identificar, por meio da literatura, os fatores organizacionais e operacionais que causam a fragmentação da documentação e o esvaziamento da memória institucional na rotina do setor público;
 
-2) correlacionar as práticas de *Docs as Code* com as etapas de criação, retenção e disseminação da Gestão do Conhecimento;
+2) correlacionar as práticas de *Docs as Code* com as etapas de criação, retenção e disseminação do Conhecimento;
 
-3) analisar os requisitos técnicos, normativos e as barreiras culturais para a implementação dessa abordagem em equipes multidisciplinares da Administração Pública;
+3) analisar os requisitos técnicos, normativos e as barreiras culturais para a implementação dessa abordagem na Administração Pública;
 
 4) propor diretrizes práticas de fluxo de trabalho baseado em *Docs as Code*, voltado à sustentabilidade e atualização contínua da documentação institucional.
 
@@ -93,13 +93,11 @@ Por outro lado, supõe-se que a adoção da abordagem enfrente dificuldades, com
 
 A pesquisa a ser desenvolvida se classifica como: básica, quanto à natureza; qualitativa, quanto à abordagem; e exploratória, quanto ao objetivo. No que se refere aos procedimentos, trata-se de uma pesquisa de abordagem teórica, que utilizará pesquisa bibliográfica e documental.
 
-Segundo Gerhardt e Silveira (2009, p. 34), o objetivo da pesquisa básica é "gerar conhecimentos novos, úteis para o avanço da Ciência, sem aplicação prática prevista". Dessa forma, a pesquisa buscará tratar da aplicação dos princípios *Docs as Code* na gestão do conhecimento da Administração Pública, propondo diretrizes de fluxo de trabalho, mas sem a pretensão de implementá-las em um órgão específico.
+Segundo Gerhardt e Silveira (2009, p. 34) o objetivo da pesquisa básica é "gerar conhecimentos novos, úteis para o avanço da Ciência, sem aplicação prática prevista". Dessa forma, a pesquisa buscará tratar da aplicação dos princípios *Docs as Code* na gestão do conhecimento da Administração Pública, propondo diretrizes de fluxo de trabalho, mas sem a pretensão de implementá-las em um órgão específico.
 
-Pode ser classificada também como uma pesquisa qualitativa, que "não se preocupa com representatividade numérica,
-mas, sim, com o aprofundamento da compreensão de um grupo social, de uma organização, etc." (GERHARDT; SILVEIRA, 2009, p. 31-32). O que se enquadra na pesquisa, por ela não fazer uso de dados quantitativos para abordar o tema, dependendo da descrição e interpretação da literatura analisada.
+Pode ser classificada também como uma pesquisa qualitativa, que "não se preocupa com representatividade numérica, mas, sim, com o aprofundamento da compreensão de um grupo social, de uma organização, etc." (GERHARDT; SILVEIRA, 2009, p. 31-32). O que se enquadra na pesquisa, por ela não fazer uso de dados quantitativos para abordar o tema, dependendo da descrição e interpretação da literatura analisada.
 
-Quanto aos objetivos, trata-se de uma pesquisa exploratória, que busca "proporcionar maior familiaridade com o
-problema, com vistas a torná-lo mais explícito ou a constituir hipóteses" (GIL, 2002, p. 41), o que se justifica pela ausência de estudos que relacionem *Docs as Code* à Administração Pública.
+Quanto aos objetivos, trata-se de uma pesquisa exploratória, que busca "proporcionar maior familiaridade com o problema, com vistas a torná-lo mais explícito ou a constituir hipóteses" (GIL, 2002, p. 41), o que se justifica pela ausência de estudos que relacionem *Docs as Code* à Administração Pública.
 
 Inicialmente, para construir o referencial teórico da pesquisa, será realizada uma pesquisa bibliográfica, ou de fontes secundárias, que já foram publicadas. Para isso, serão buscados livros, artigos, documentações técnicas e sites sobre gestão do conhecimento, memória institucional e *Docs as Code*. Aliado a isso, pretende-se realizar uma pesquisa documental, ou seja, a coleta de dados a partir de uma fonte primária de documentos, escritos ou não. Nesse caso, serão documentos institucionais e técnicos produzidos por órgãos públicos que tratam da produção, do versionamento e da disseminação de sua documentação (MARCONI; LAKATOS, 2010, p. 157-168).
 
@@ -111,13 +109,13 @@ O objetivo, ao final da coleta e sistematização dos dados, é analisar qualita
 
 ## 6.1 Gestão do conhecimento na Administração Pública
 
-O modelo de Davenport e Prusak (1998), que situa a gestão do conhecimento sob a perspectiva do mercado, propõe três processos: a geração, a codificação e coordenação e a transferência do conhecimento, que pode estar nas pessoas (tácito) ou registrado em processos e documentos (explícito). Os modos de geração do conhecimento organizacional incluem a "aquisição, aluguel, recursos dedicados, fusão, adaptação e redes de conhecimento" (CORRÊA; FRANÇA; ZIVIANI, 2018, p. 53). Depois de gerado, o conhecimento deve ser codificado em formatos que possam ser compartilhados, armazenados e combinados, de forma acessível e útil aos demais e orientada aos objetivos da organização. Por fim, a transmissão e a absorção do conhecimento acontecem naturalmente e podem ser incentivadas por conversas, feiras e fóruns, mas dependem de uma cultura de compartilhamento na organização (CORRÊA; FRANÇA; ZIVIANI, 2018, p. 54-56).
+O modelo de Davenport e Prusak (1998) que situa a gestão do conhecimento sob a perspectiva do mercado, propõe três processos: a geração, a codificação e coordenação e a transferência do conhecimento, que pode estar nas pessoas (tácito) ou registrado em processos e documentos (explícito). Os modos de geração do conhecimento organizacional incluem a "aquisição, aluguel, recursos dedicados, fusão, adaptação e redes de conhecimento" (Corrêa; França; Ziviani, 2018, p. 53). Depois de gerado, o conhecimento deve ser codificado em formatos que possam ser compartilhados, armazenados e combinados, de forma acessível e útil aos demais e orientada aos objetivos da organização. Por fim, a transmissão e a absorção do conhecimento acontecem naturalmente e podem ser incentivadas por conversas, feiras e fóruns, mas dependem de uma cultura de compartilhamento na organização (Corrêa; França; Ziviani, 2018).
 
 Por sua vez, Nonaka e Takeuchi (1997) propõem um modelo genérico de criação do conhecimento organizacional, baseado na interação entre os conhecimentos tácito e explícito. A partir da interação entre os indivíduos, o conhecimento tácito pode ser convertido em explícito, na forma de um novo conceito, que deve ser validado e combinado com o conhecimento já registrado. O processo se repete, ampliando o conhecimento para outros níveis organizacionais e integrando-o ao fluxo de trabalho de modo claro e sistemático (CORRÊA *et al.*, 2019, p. 151-153).
 
 > Sob o enfoque do conhecimento tácito, o *framework* de Nonaka e Takeuchi (1997) apresenta cinco fases do processo de criação do conhecimento: 1) compartilhamento do conhecimento tácito; 2) criação de conceitos; 3) justificação de conceitos; 4) construção de um arquétipo; e 5) difusão interativa do conhecimento, as quais utilizam os modos de conversão do conhecimento SECI [Socialização, Externalização, Combinação e Internalização], aliados às cinco condições capacitadoras [intenção, autonomia, flutuação/caos criativo, redundância e variedade de requisitos] [...] (CORRÊA *et al.*, 2019, p. 150).
 
-Entretanto, o setor público possui finalidades diferentes das do setor privado, uma vez que busca gerar valor para a sociedade e atender aos seus interesses a partir de recursos públicos, o que torna necessária uma abordagem própria de gestão do conhecimento (RIBEIRO; IZQUIERDO, 2017, p. 58-63). Além disso, devem ser considerados os problemas característicos dessas organizações relacionados à gestão interna do conhecimento, como a rigidez de regulamentos e regras, a concentração do conhecimento em poucas pessoas, o uso intensivo das Tecnologias da Informação e Comunicação (TICs) sem uma cultura organizacional apropriada e a despreocupação dos dirigentes em preservar a memória organizacional (RIBEIRO; IZQUIERDO, 2017, p. 64-65). Em relação aos cidadãos e aos servidores, destacam-se a perda de foco no cidadão, a padronização de políticas públicas, o desperdício do conhecimento de servidores cuja formação excede as necessidades de seus cargos e a ausência de formação profissional continuada (RIBEIRO; IZQUIERDO, 2017, p. 66).
+Entretanto, o setor público possui finalidades diferentes das do setor privado, uma vez que busca gerar valor para a sociedade e atende aos seus interesses a partir de recursos públicos, o que torna necessária uma abordagem própria de gestão do conhecimento (Ribeiro; Izquierdo, 2017, p. 58-63). Além disso, devem ser considerados os problemas característicos dessas organizações relacionados à gestão interna do conhecimento, como: a rigidez de regulamentos e regras, a concentração do conhecimento em poucas pessoas, o uso intensivo das Tecnologias da Informação e Comunicação (TICs) sem uma cultura organizacional apropriada e a despreocupação dos dirigentes em preservar a memória organizacional (Ribeiro; Izquierdo, 2017, p. 64-65). Em relação aos cidadãos e aos servidores, destacam-se a perda de foco no cidadão, a padronização de políticas públicas, o desperdício do conhecimento de servidores cuja formação excede as necessidades de seus cargos e a ausência de formação profissional continuada (Ribeiro; Izquierdo, 2017, p. 66).
 
 ## 6.2 Abordagem do *Docs as Code*
 
